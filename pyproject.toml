@@ -4,8 +4,16 @@ version = "0.1.0"
 description = "ЛР 11: сдадут ли квартиру в Астане за 14 дней — модель и веб-сервис на FastAPI"
 requires-python = ">=3.12"
 dependencies = [
+    "fastapi>=0.166.0",
     "joblib>=1.6.0",
     "pandas>=2.2",
     "python-dotenv>=1.0",
     "scikit-learn>=1.5",
+    "uvicorn>=0.56.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
 ]
