@@ -1,0 +1,12 @@
+# окружение и настройки
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# данные и обученные модели (большие файлы)
+data/*.csv
+models/*.joblib
+models/*.json
